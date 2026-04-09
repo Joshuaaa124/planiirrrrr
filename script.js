@@ -13,9 +13,9 @@ const popeyesMenu = [
 // Market snacks - whole pizza boxes (Pizza Haus Naga pricing)
 const snacksMenu = [
     { name: "🧇 Caramel Waffle (her favorite!)", price: 85 },
-    { name: "🍕 Whole Hawaiian Pizza (Pizza Haus)", price: 100 },
-    { name: "🍕 Whole Pepperoni Pizza (Pizza Haus)", price: 100 },
-    { name: "🍕 Whole Cheese Pizza (Pizza Haus)", price: 100 },
+    { name: "🍕 Whole Hawaiian Pizza (Pizza Haus)", price: 140 },
+    { name: "🍕 Whole Pepperoni Pizza (Pizza Haus)", price: 140 },
+    { name: "🍕 Whole Cheese Pizza (Pizza Haus)", price: 150 },
     { name: "🍪 Chocolate Chip Cookies (3pcs)", price: 65 },
     { name: "🍫 Fudgy Brownie Bites", price: 70 },
     { name: "🥨 Cinnamon Pretzel Bites", price: 60 }
