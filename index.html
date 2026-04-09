@@ -1,0 +1,87 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Our First Summer Together | Patitinan Beach Trip</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- html2canvas for receipt download as image -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+<div class="bg-wave"></div>
+<main class="container">
+    <div class="hero-badge">
+        <span class="badge"><i class="fas fa-heart"></i> our first summer together</span>
+        <h1>me & my angela <br> patitinan beach trip</h1>
+        <p class="subhead"><i class="fas fa-camera"></i> nonstop photos · waves · her smile</p>
+    </div>
+
+    <div class="planner-grid">
+        <!-- left: choices -->
+        <div class="selection-panel">
+            <!-- date card -->
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>our perfect date</h3>
+                </div>
+                <div class="date-group" id="dateGroup">
+                    <label class="date-option"><input type="radio" name="tripDate" value="April 24"> <span>April 24</span></label>
+                    <label class="date-option"><input type="radio" name="tripDate" value="April 25"> <span>April 25</span></label>
+                    <label class="date-option"><input type="radio" name="tripDate" value="May 3" checked> <span>May 3 ✨</span></label>
+                    <label class="date-option"><input type="radio" name="tripDate" value="May 5"> <span>May 5</span></label>
+                </div>
+            </div>
+
+            <!-- popeyes lunch (day of trip) -->
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-drumstick-bite"></i>
+                    <h3>🍗 Popeyes lunch · 9AM</h3>
+                </div>
+                <div class="options-grid" id="popeyesContainer"></div>
+            </div>
+
+            <!-- market snacks: whole pizza, caramel waffle, extra goodies -->
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-shopping-basket"></i>
+                    <h3>🍿 snacks</h3>
+                </div>
+                <p class="helper-text"><i class="fas fa-heart"></i> caramel waffle (her fav!) · pizza · extra treats</p>
+                <div class="options-grid" id="snacksContainer"></div>
+            </div>
+
+            <!-- drinks (market) -->
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-wine-bottle"></i>
+                    <h3>🥤 refreshing drinks · market fresh</h3>
+                </div>
+                <div class="options-grid" id="drinksContainer"></div>
+            </div>
+
+            <button class="btn-generate" id="generateReceiptBtn"><i class="fas fa-receipt"></i> generate our trip receipt</button>
+            <button class="btn-reset" id="resetSelectionsBtn"><i class="fas fa-undo-alt"></i> clear all choices</button>
+            <button class="btn-download" id="downloadReceiptBtn" style="display: none;"><i class="fas fa-download"></i> download receipt as image</button>
+        </div>
+
+        <!-- right: receipt -->
+        <div class="receipt-area">
+            <div class="receipt-card" id="receiptCard">
+                <div class="receipt-placeholder">
+                    <i class="fas fa-cloud-sun"></i>
+                    <p>pick popeyes lunch, snacks & drinks — then click generate.<br>your personalized receipt + full itinerary will appear here 💌</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
